@@ -1,0 +1,14 @@
+{"eventId":"7da0ef92-833d-4025-bbec-e6d959a2d798","level":"info","message":"Processing event: invoice.created","timestamp":"2026-03-04T16:22:05.618Z"}
+{"level":"debug","message":"Found 1 policies for event invoice.created","timestamp":"2026-03-04T16:22:05.622Z"}
+{"level":"info","message":"Executing policy: Revenue Recognition","timestamp":"2026-03-04T16:22:05.623Z"}
+{"eventId":"3921d877-3002-48c1-9f18-2ddc9421f664","level":"info","message":"Processing event: invoice.created","timestamp":"2026-03-04T16:22:05.714Z"}
+{"level":"debug","message":"Found 1 policies for event invoice.created","timestamp":"2026-03-04T16:22:05.718Z"}
+{"level":"debug","message":"Policy Product Only Policy conditions not met","timestamp":"2026-03-04T16:22:05.719Z"}
+{"eventId":"1850a7f1-ce22-4c8b-9bef-b1c82b3ef5c4","level":"info","message":"Processing event: invoice.created","timestamp":"2026-03-04T16:33:48.315Z"}
+{"level":"debug","message":"Found 2 policies for event invoice.created","timestamp":"2026-03-04T16:33:48.322Z"}
+{"level":"info","message":"Executing policy: Immediate Revenue","timestamp":"2026-03-04T16:33:48.323Z"}
+{"level":"debug","message":"Policy Deferred Revenue conditions not met","timestamp":"2026-03-04T16:33:48.340Z"}
+{"eventId":"0bd1f681-2da2-458d-b703-cbf6c291f69c","level":"info","message":"Processing event: invoice.created","timestamp":"2026-03-04T16:33:48.354Z"}
+{"level":"debug","message":"Found 2 policies for event invoice.created","timestamp":"2026-03-04T16:33:48.354Z"}
+{"level":"debug","message":"Policy Immediate Revenue conditions not met","timestamp":"2026-03-04T16:33:48.355Z"}
+{"level":"info","message":"Executing policy: Deferred Revenue","timestamp":"2026-03-04T16:33:48.356Z"}
